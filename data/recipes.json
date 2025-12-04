@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Pâtes Carbonara",
+    "image": "https://gourmandiz.dhnet.be/wp-content/uploads/2018/03/carbonara-e1521461363147.jpg",
+    "time": "20 min",
+    "ingredients": [
+      "Pâtes (spaghetti)",
+      "Œufs (3)",
+      "Lardons (200g)",
+      "Parmesan râpé (100g)",
+      "Sel",
+      "Poivre"
+    ],
+    "steps": "Faites cuire les pâtes dans de l'eau salée bouillante. Pendant ce temps, faites revenir les lardons dans une poêle. Battez les œufs avec le parmesan. Égouttez les pâtes, mélangez-les avec les œufs et le fromage hors du feu. Ajoutez les lardons, poivrez et servez immédiatement."
+  },
+  {
+    "id": 2,
+    "name": "Salade César",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvi_I_MZLH4emQnnOIomYnzssY7l9BJOiUVA&s",
+    "time": "10 min",
+    "ingredients": [
+      "Laitue romaine",
+      "Poulet grillé (1 filet)",
+      "Croûtons",
+      "Parmesan",
+      "Sauce César"
+    ],
+    "steps": "Lavez et coupez la laitue en morceaux. Coupez le poulet grillé en lamelles. Dans un grand bol, mélangez la laitue, le poulet, les croûtons et le parmesan. Arrosez de sauce César, mélangez bien et servez frais."
+  },
+  {
+    "id": 3,
+    "name": "Omelette aux Champignons",
+    "image": "https://adc-dev-images-recipes.s3.eu-west-1.amazonaws.com/REP_lv_15627_omelette_champignons_paris_pleurote_cepes_persil_.jpg",
+    "time": "15 min",
+    "ingredients": [
+      "Œufs (4)",
+      "Champignons frais (200g)",
+      "Beurre",
+      "Fromage râpé",
+      "Persil",
+      "Sel",
+      "Poivre"
+    ],
+    "steps": "Coupez les champignons en lamelles et faites-les revenir dans du beurre. Battez les œufs avec du sel et du poivre. Versez les œufs sur les champignons dans la poêle. Laissez cuire doucement, ajoutez le fromage, pliez l'omelette et servez avec du persil frais."
+  },
+  {
+    "id": 4,
+    "name": "Pizza Margherita",
+    "image": "https://uk.ooni.com/cdn/shop/articles/20220211142645-margherita-9920_e41233d5-dcec-461c-b07e-03245f031dfe.jpg?v=1737105431&width=1080",
+    "time": "30 min",
+    "ingredients": [
+      "Pâte à pizza",
+      "Sauce tomate",
+      "Mozzarella",
+      "Basilic frais",
+      "Huile d'olive",
+      "Sel"
+    ],
+    "steps": "Étalez la pâte à pizza sur une plaque. Étalez la sauce tomate uniformément. Ajoutez des morceaux de mozzarella. Arrosez d'huile d'olive et salez légèrement. Faites cuire au four à 220°C pendant 15-20 minutes. Ajoutez le basilic frais avant de servir."
+  },
+  {
+    "id": 5,
+    "name": "Smoothie aux Fruits",
+    "image": "https://wordpress.potagercity.fr/wp-content/uploads/2019/06/Smoothie-aux-fruits-rouges.jpg",
+    "time": "5 min",
+    "ingredients": [
+      "Banane (1)",
+      "Fraises (10)",
+      "Yaourt nature (1)",
+      "Lait (100ml)",
+      "Miel (1 cuillère)"
+    ],
+    "steps": "Mettez tous les ingrédients dans un blender. Mixez jusqu'à obtenir une consistance lisse et crémeuse. Ajoutez plus de lait si le smoothie est trop épais. Versez dans un grand verre et dégustez immédiatement."
+  },
+  {
+    "id": 6,
+    "name": "Tacos au Bœuf",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6dyywpbGkGyEJgkYWhi9EqKNaZlJwaUXWDQ&s",
+    "time": "25 min",
+    "ingredients": [
+      "Viande hachée (400g)",
+      "Tortillas",
+      "Tomates",
+      "Laitue",
+      "Fromage râpé",
+      "Crème fraîche",
+      "Épices mexicaines"
+    ],
+    "steps": "Faites revenir la viande hachée avec les épices mexicaines. Chauffez les tortillas. Coupez les tomates et la laitue. Garnissez chaque tortilla de viande, de légumes, de fromage et de crème fraîche. Pliez et dégustez!"
+  }
+]
