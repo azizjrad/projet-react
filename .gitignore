@@ -28,3 +28,6 @@ yarn-error.log*
 
 # Vite
 .vite/
+
+# Documentation files
+*.md
